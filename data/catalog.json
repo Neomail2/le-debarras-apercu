@@ -44,7 +44,7 @@
       "name": "Vestes & doudounes",
       "tagline": "Vestes de mi-saison et doudounes bien chaudes.",
       "universe": "vetements",
-      "count": 13,
+      "count": 14,
       "cover": {
         "type": "image",
         "src": "doudoune-6-1-1600.webp",
@@ -104,9 +104,9 @@
     {
       "id": "chaussures",
       "name": "Chaussures",
-      "tagline": "Baskets sport ou lux, sabots et sandales.",
+      "tagline": "Baskets sport ou lux, bottes, mules, sabots et sandales.",
       "universe": "chaussures",
-      "count": 18,
+      "count": 25,
       "cover": {
         "type": "image",
         "src": "couverture-chaussures-v8-1600.webp",
@@ -966,6 +966,50 @@
               "alt": "Doudoune noire ou marine, coloris bleu marine, vue 3"
             }
           ]
+        }
+      ]
+    },
+    {
+      "id": "p-doudoune-noire-mate",
+      "slug": "doudoune-noire-mate",
+      "category": "vestes-doudounes",
+      "name": "Doudoune noire mate",
+      "description": "Doudoune matelassée noire mate à grande capuche, avec rabat à pressions et grandes poches. Écusson rond sur la manche.",
+      "featured": false,
+      "media": [
+        {
+          "type": "image",
+          "src": "doudoune-noire-mate-1-1600.webp",
+          "w": 1600,
+          "h": 2000,
+          "thumb": "doudoune-noire-mate-1-800.webp",
+          "small": "doudoune-noire-mate-1-400.webp",
+          "alt": "Doudoune noire mate, coloris noir, vue 1"
+        },
+        {
+          "type": "image",
+          "src": "doudoune-noire-mate-2-1600.webp",
+          "w": 1600,
+          "h": 2000,
+          "thumb": "doudoune-noire-mate-2-800.webp",
+          "small": "doudoune-noire-mate-2-400.webp",
+          "alt": "Doudoune noire mate, coloris noir, vue 2"
+        },
+        {
+          "type": "image",
+          "src": "doudoune-noire-mate-3-1600.webp",
+          "w": 1600,
+          "h": 2000,
+          "thumb": "doudoune-noire-mate-3-800.webp",
+          "small": "doudoune-noire-mate-3-400.webp",
+          "alt": "Doudoune noire mate, coloris noir, vue 3"
+        }
+      ],
+      "price": 190,
+      "status": "disponible",
+      "colors": [
+        {
+          "name": "Noir"
         }
       ]
     },
@@ -2095,6 +2139,194 @@
               "thumb": "chaussure-sport-9-noir-et-bleu-1-800.webp",
               "small": "chaussure-sport-9-noir-et-bleu-1-400.webp",
               "alt": "Chaussure sport à vagues, coloris noir et bleu, vue 1"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "p-chaussure-sport-running",
+      "slug": "chaussure-sport-running",
+      "category": "chaussures",
+      "name": "Chaussure sport running",
+      "description": "Chaussure de running légère, à semelle épaisse bien amortie et dessus en maille respirante. Trois coloris : gris et corail, blanc et rouge, ou blanc et noir.",
+      "featured": false,
+      "media": [
+        {
+          "type": "image",
+          "src": "chaussure-sport-running-1-1600.webp",
+          "w": 1600,
+          "h": 2000,
+          "thumb": "chaussure-sport-running-1-800.webp",
+          "small": "chaussure-sport-running-1-400.webp",
+          "alt": "Chaussure sport running, coloris gris et corail, vue 1"
+        },
+        {
+          "type": "image",
+          "src": "chaussure-sport-running-2-1600.webp",
+          "w": 1600,
+          "h": 2000,
+          "thumb": "chaussure-sport-running-2-800.webp",
+          "small": "chaussure-sport-running-2-400.webp",
+          "alt": "Chaussure sport running, coloris gris et corail, vue 2"
+        }
+      ],
+      "price": 110,
+      "status": "disponible",
+      "colors": [
+        {
+          "name": "Gris et corail"
+        },
+        {
+          "name": "Blanc et rouge",
+          "media": [
+            {
+              "type": "image",
+              "src": "chaussure-sport-running-blanc-et-rouge-1-1600.webp",
+              "w": 1600,
+              "h": 2000,
+              "thumb": "chaussure-sport-running-blanc-et-rouge-1-800.webp",
+              "small": "chaussure-sport-running-blanc-et-rouge-1-400.webp",
+              "alt": "Chaussure sport running, coloris blanc et rouge, vue 1"
+            }
+          ]
+        },
+        {
+          "name": "Blanc et noir",
+          "media": [
+            {
+              "type": "image",
+              "src": "chaussure-sport-running-blanc-et-noir-1-1600.webp",
+              "w": 1600,
+              "h": 2000,
+              "thumb": "chaussure-sport-running-blanc-et-noir-1-800.webp",
+              "small": "chaussure-sport-running-blanc-et-noir-1-400.webp",
+              "alt": "Chaussure sport running, coloris blanc et noir, vue 1"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "p-chaussure-sport-a-semelle-gomme",
+      "slug": "chaussure-sport-a-semelle-gomme",
+      "category": "chaussures",
+      "name": "Chaussure sport à semelle gomme",
+      "description": "Basket basse rétro à bout renforcé et semelle gomme. Cinq coloris : blanc et noir, bordeaux, crème crochet, noir ou blanc et bordeaux.",
+      "featured": false,
+      "media": [
+        {
+          "type": "image",
+          "src": "chaussure-sport-a-semelle-gomme-1-1600.webp",
+          "w": 1600,
+          "h": 2000,
+          "thumb": "chaussure-sport-a-semelle-gomme-1-800.webp",
+          "small": "chaussure-sport-a-semelle-gomme-1-400.webp",
+          "alt": "Chaussure sport à semelle gomme, coloris blanc et noir, vue 1"
+        },
+        {
+          "type": "image",
+          "src": "chaussure-sport-a-semelle-gomme-2-1600.webp",
+          "w": 1600,
+          "h": 2000,
+          "thumb": "chaussure-sport-a-semelle-gomme-2-800.webp",
+          "small": "chaussure-sport-a-semelle-gomme-2-400.webp",
+          "alt": "Chaussure sport à semelle gomme, coloris blanc et noir, vue 2"
+        },
+        {
+          "type": "video",
+          "src": "chaussure-sport-a-semelle-gomme-video.mp4",
+          "w": 464,
+          "h": 580,
+          "poster": "chaussure-sport-a-semelle-gomme-1-800.webp"
+        }
+      ],
+      "price": 110,
+      "status": "disponible",
+      "colors": [
+        {
+          "name": "Blanc et noir"
+        },
+        {
+          "name": "Bordeaux",
+          "media": [
+            {
+              "type": "image",
+              "src": "chaussure-sport-a-semelle-gomme-bordeaux-1-1600.webp",
+              "w": 1600,
+              "h": 2000,
+              "thumb": "chaussure-sport-a-semelle-gomme-bordeaux-1-800.webp",
+              "small": "chaussure-sport-a-semelle-gomme-bordeaux-1-400.webp",
+              "alt": "Chaussure sport à semelle gomme, coloris bordeaux, vue 1"
+            },
+            {
+              "type": "image",
+              "src": "chaussure-sport-a-semelle-gomme-bordeaux-2-1600.webp",
+              "w": 1600,
+              "h": 2000,
+              "thumb": "chaussure-sport-a-semelle-gomme-bordeaux-2-800.webp",
+              "small": "chaussure-sport-a-semelle-gomme-bordeaux-2-400.webp",
+              "alt": "Chaussure sport à semelle gomme, coloris bordeaux, vue 2"
+            }
+          ]
+        },
+        {
+          "name": "Crème crochet",
+          "media": [
+            {
+              "type": "image",
+              "src": "chaussure-sport-a-semelle-gomme-creme-crochet-1-1600.webp",
+              "w": 1600,
+              "h": 2000,
+              "thumb": "chaussure-sport-a-semelle-gomme-creme-crochet-1-800.webp",
+              "small": "chaussure-sport-a-semelle-gomme-creme-crochet-1-400.webp",
+              "alt": "Chaussure sport à semelle gomme, coloris crème crochet, vue 1"
+            },
+            {
+              "type": "image",
+              "src": "chaussure-sport-a-semelle-gomme-creme-crochet-2-1600.webp",
+              "w": 1600,
+              "h": 2000,
+              "thumb": "chaussure-sport-a-semelle-gomme-creme-crochet-2-800.webp",
+              "small": "chaussure-sport-a-semelle-gomme-creme-crochet-2-400.webp",
+              "alt": "Chaussure sport à semelle gomme, coloris crème crochet, vue 2"
+            }
+          ]
+        },
+        {
+          "name": "Noir",
+          "media": [
+            {
+              "type": "image",
+              "src": "chaussure-sport-a-semelle-gomme-noir-1-1600.webp",
+              "w": 1600,
+              "h": 2000,
+              "thumb": "chaussure-sport-a-semelle-gomme-noir-1-800.webp",
+              "small": "chaussure-sport-a-semelle-gomme-noir-1-400.webp",
+              "alt": "Chaussure sport à semelle gomme, coloris noir, vue 1"
+            }
+          ]
+        },
+        {
+          "name": "Blanc et bordeaux",
+          "media": [
+            {
+              "type": "image",
+              "src": "chaussure-sport-a-semelle-gomme-blanc-et-bordeaux-1-1600.webp",
+              "w": 1600,
+              "h": 2000,
+              "thumb": "chaussure-sport-a-semelle-gomme-blanc-et-bordeaux-1-800.webp",
+              "small": "chaussure-sport-a-semelle-gomme-blanc-et-bordeaux-1-400.webp",
+              "alt": "Chaussure sport à semelle gomme, coloris blanc et bordeaux, vue 1"
+            },
+            {
+              "type": "image",
+              "src": "chaussure-sport-a-semelle-gomme-blanc-et-bordeaux-2-1600.webp",
+              "w": 1600,
+              "h": 2000,
+              "thumb": "chaussure-sport-a-semelle-gomme-blanc-et-bordeaux-2-800.webp",
+              "small": "chaussure-sport-a-semelle-gomme-blanc-et-bordeaux-2-400.webp",
+              "alt": "Chaussure sport à semelle gomme, coloris blanc et bordeaux, vue 2"
             }
           ]
         }
@@ -3291,6 +3523,265 @@
       ]
     },
     {
+      "id": "p-bottines-fourrees-kaki",
+      "slug": "bottines-fourrees-kaki",
+      "category": "chaussures",
+      "name": "Bottines fourrées kaki",
+      "description": "Bottines courtes façon daim kaki, doublées d’une fourrure bien chaude. Elles s’enfilent en un geste.",
+      "featured": false,
+      "media": [
+        {
+          "type": "image",
+          "src": "bottines-fourrees-kaki-1-1600.webp",
+          "w": 1600,
+          "h": 2000,
+          "thumb": "bottines-fourrees-kaki-1-800.webp",
+          "small": "bottines-fourrees-kaki-1-400.webp",
+          "alt": "Bottines fourrées kaki, coloris kaki, vue 1"
+        },
+        {
+          "type": "image",
+          "src": "bottines-fourrees-kaki-2-1600.webp",
+          "w": 1600,
+          "h": 2000,
+          "thumb": "bottines-fourrees-kaki-2-800.webp",
+          "small": "bottines-fourrees-kaki-2-400.webp",
+          "alt": "Bottines fourrées kaki, coloris kaki, vue 2"
+        },
+        {
+          "type": "image",
+          "src": "bottines-fourrees-kaki-3-1600.webp",
+          "w": 1600,
+          "h": 2000,
+          "thumb": "bottines-fourrees-kaki-3-800.webp",
+          "small": "bottines-fourrees-kaki-3-400.webp",
+          "alt": "Bottines fourrées kaki, coloris kaki, vue 3"
+        }
+      ],
+      "price": 120,
+      "status": "disponible",
+      "colors": [
+        {
+          "name": "Kaki"
+        }
+      ]
+    },
+    {
+      "id": "p-bottines-fourrees-a-plateforme",
+      "slug": "bottines-fourrees-a-plateforme",
+      "category": "chaussures",
+      "name": "Bottines fourrées à plateforme",
+      "description": "Bottines courtes façon daim noir sur une épaisse semelle plateforme, doublées de fourrure. Chaudes et confortables tout l’hiver.",
+      "featured": false,
+      "media": [
+        {
+          "type": "image",
+          "src": "bottines-fourrees-a-plateforme-1-1600.webp",
+          "w": 1600,
+          "h": 2000,
+          "thumb": "bottines-fourrees-a-plateforme-1-800.webp",
+          "small": "bottines-fourrees-a-plateforme-1-400.webp",
+          "alt": "Bottines fourrées à plateforme, coloris noir, vue 1"
+        },
+        {
+          "type": "image",
+          "src": "bottines-fourrees-a-plateforme-2-1600.webp",
+          "w": 1600,
+          "h": 2000,
+          "thumb": "bottines-fourrees-a-plateforme-2-800.webp",
+          "small": "bottines-fourrees-a-plateforme-2-400.webp",
+          "alt": "Bottines fourrées à plateforme, coloris noir, vue 2"
+        },
+        {
+          "type": "image",
+          "src": "bottines-fourrees-a-plateforme-3-1600.webp",
+          "w": 1600,
+          "h": 2000,
+          "thumb": "bottines-fourrees-a-plateforme-3-800.webp",
+          "small": "bottines-fourrees-a-plateforme-3-400.webp",
+          "alt": "Bottines fourrées à plateforme, coloris noir, vue 3"
+        },
+        {
+          "type": "video",
+          "src": "bottines-fourrees-a-plateforme-video.mp4",
+          "w": 464,
+          "h": 580,
+          "poster": "bottines-fourrees-a-plateforme-1-800.webp"
+        }
+      ],
+      "price": 120,
+      "status": "disponible",
+      "colors": [
+        {
+          "name": "Noir"
+        }
+      ]
+    },
+    {
+      "id": "p-bottes-fourrees",
+      "slug": "bottes-fourrees",
+      "category": "chaussures",
+      "name": "Bottes fourrées",
+      "description": "Bottes mi-mollet façon daim, doublées de fourrure, sur une semelle souple. Deux coloris : châtaigne ou gris.",
+      "featured": false,
+      "media": [
+        {
+          "type": "image",
+          "src": "bottes-fourrees-1-1600.webp",
+          "w": 1600,
+          "h": 2000,
+          "thumb": "bottes-fourrees-1-800.webp",
+          "small": "bottes-fourrees-1-400.webp",
+          "alt": "Bottes fourrées, coloris châtaigne, vue 1"
+        },
+        {
+          "type": "image",
+          "src": "bottes-fourrees-2-1600.webp",
+          "w": 1600,
+          "h": 2000,
+          "thumb": "bottes-fourrees-2-800.webp",
+          "small": "bottes-fourrees-2-400.webp",
+          "alt": "Bottes fourrées, coloris châtaigne, vue 2"
+        }
+      ],
+      "price": 120,
+      "status": "disponible",
+      "colors": [
+        {
+          "name": "Châtaigne"
+        },
+        {
+          "name": "Gris",
+          "media": [
+            {
+              "type": "image",
+              "src": "bottes-fourrees-gris-1-1600.webp",
+              "w": 1600,
+              "h": 2000,
+              "thumb": "bottes-fourrees-gris-1-800.webp",
+              "small": "bottes-fourrees-gris-1-400.webp",
+              "alt": "Bottes fourrées, coloris gris, vue 1"
+            },
+            {
+              "type": "image",
+              "src": "bottes-fourrees-gris-2-1600.webp",
+              "w": 1600,
+              "h": 2000,
+              "thumb": "bottes-fourrees-gris-2-800.webp",
+              "small": "bottes-fourrees-gris-2-400.webp",
+              "alt": "Bottes fourrées, coloris gris, vue 2"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "p-mules-fourrees-a-plateforme",
+      "slug": "mules-fourrees-a-plateforme",
+      "category": "chaussures",
+      "name": "Mules fourrées à plateforme",
+      "description": "Mules façon daim châtaigne sur semelle plateforme, avec un gros col en fourrure crème. Douces et chaudes, elles s’enfilent en un geste.",
+      "featured": false,
+      "media": [
+        {
+          "type": "image",
+          "src": "mules-fourrees-a-plateforme-1-1600.webp",
+          "w": 1600,
+          "h": 2000,
+          "thumb": "mules-fourrees-a-plateforme-1-800.webp",
+          "small": "mules-fourrees-a-plateforme-1-400.webp",
+          "alt": "Mules fourrées à plateforme, coloris châtaigne, vue 1"
+        },
+        {
+          "type": "image",
+          "src": "mules-fourrees-a-plateforme-2-1600.webp",
+          "w": 1600,
+          "h": 2000,
+          "thumb": "mules-fourrees-a-plateforme-2-800.webp",
+          "small": "mules-fourrees-a-plateforme-2-400.webp",
+          "alt": "Mules fourrées à plateforme, coloris châtaigne, vue 2"
+        },
+        {
+          "type": "image",
+          "src": "mules-fourrees-a-plateforme-3-1600.webp",
+          "w": 1600,
+          "h": 2000,
+          "thumb": "mules-fourrees-a-plateforme-3-800.webp",
+          "small": "mules-fourrees-a-plateforme-3-400.webp",
+          "alt": "Mules fourrées à plateforme, coloris châtaigne, vue 3"
+        }
+      ],
+      "price": 120,
+      "status": "disponible",
+      "colors": [
+        {
+          "name": "Châtaigne"
+        }
+      ]
+    },
+    {
+      "id": "p-mules-fourrees-a-bord-tresse",
+      "slug": "mules-fourrees-a-bord-tresse",
+      "category": "chaussures",
+      "name": "Mules fourrées à bord tressé",
+      "description": "Mules façon daim beige taupe, doublées de fourrure, avec un bord tressé. Épaisse semelle crantée, pour la maison comme pour sortir.",
+      "featured": false,
+      "media": [
+        {
+          "type": "image",
+          "src": "mules-fourrees-a-bord-tresse-1-1600.webp",
+          "w": 1600,
+          "h": 2000,
+          "thumb": "mules-fourrees-a-bord-tresse-1-800.webp",
+          "small": "mules-fourrees-a-bord-tresse-1-400.webp",
+          "alt": "Mules fourrées à bord tressé, coloris beige taupe, vue 1"
+        },
+        {
+          "type": "image",
+          "src": "mules-fourrees-a-bord-tresse-2-1600.webp",
+          "w": 1600,
+          "h": 2000,
+          "thumb": "mules-fourrees-a-bord-tresse-2-800.webp",
+          "small": "mules-fourrees-a-bord-tresse-2-400.webp",
+          "alt": "Mules fourrées à bord tressé, coloris beige taupe, vue 2"
+        },
+        {
+          "type": "image",
+          "src": "mules-fourrees-a-bord-tresse-3-1600.webp",
+          "w": 1600,
+          "h": 2000,
+          "thumb": "mules-fourrees-a-bord-tresse-3-800.webp",
+          "small": "mules-fourrees-a-bord-tresse-3-400.webp",
+          "alt": "Mules fourrées à bord tressé, coloris beige taupe, vue 3"
+        },
+        {
+          "type": "image",
+          "src": "mules-fourrees-a-bord-tresse-4-1600.webp",
+          "w": 1600,
+          "h": 2000,
+          "thumb": "mules-fourrees-a-bord-tresse-4-800.webp",
+          "small": "mules-fourrees-a-bord-tresse-4-400.webp",
+          "alt": "Mules fourrées à bord tressé, coloris beige taupe, vue 4"
+        },
+        {
+          "type": "image",
+          "src": "mules-fourrees-a-bord-tresse-5-1600.webp",
+          "w": 1600,
+          "h": 2000,
+          "thumb": "mules-fourrees-a-bord-tresse-5-800.webp",
+          "small": "mules-fourrees-a-bord-tresse-5-400.webp",
+          "alt": "Mules fourrées à bord tressé, coloris beige taupe, vue 5"
+        }
+      ],
+      "price": 130,
+      "status": "disponible",
+      "colors": [
+        {
+          "name": "Beige taupe"
+        }
+      ]
+    },
+    {
       "id": "p-sabots",
       "slug": "sabots",
       "category": "chaussures",
@@ -3569,6 +4060,6 @@
     "showSizes": false,
     "showStatus": true
   },
-  "updatedAt": "2026-11-28T04:00:03.160Z",
+  "updatedAt": "2026-11-28T12:09:37.373Z",
   "quality": "Toutes nos pièces sont en qualité 1.1 !"
 }
