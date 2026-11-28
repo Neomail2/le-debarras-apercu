@@ -44,7 +44,7 @@
       "name": "Vestes & doudounes",
       "tagline": "Vestes de mi-saison et doudounes bien chaudes.",
       "universe": "vetements",
-      "count": 14,
+      "count": 20,
       "cover": {
         "type": "image",
         "src": "doudoune-6-1-1600.webp",
@@ -756,6 +756,32 @@
       ]
     },
     {
+      "id": "p-parka-grise-a-fourrure",
+      "slug": "parka-grise-a-fourrure",
+      "category": "vestes-doudounes",
+      "name": "Parka grise à fourrure",
+      "description": "Parka courte gris anthracite à capuche, avec une bordure fourrée amovible. Poches à rabat, poignets et bas côtelés.",
+      "featured": false,
+      "media": [
+        {
+          "type": "image",
+          "src": "parka-grise-a-fourrure-1-1600.webp",
+          "w": 1600,
+          "h": 2000,
+          "thumb": "parka-grise-a-fourrure-1-800.webp",
+          "small": "parka-grise-a-fourrure-1-400.webp",
+          "alt": "Parka grise à fourrure, coloris gris anthracite, vue 1"
+        }
+      ],
+      "price": 190,
+      "status": "disponible",
+      "colors": [
+        {
+          "name": "Gris anthracite"
+        }
+      ]
+    },
+    {
       "id": "p-doudoune-3",
       "slug": "doudoune-3",
       "category": "vestes-doudounes",
@@ -873,6 +899,67 @@
       "colors": [
         {
           "name": "Gris anthracite"
+        }
+      ]
+    },
+    {
+      "id": "p-doudoune-bleu-nuit",
+      "slug": "doudoune-bleu-nuit",
+      "category": "vestes-doudounes",
+      "name": "Doudoune bleu nuit",
+      "description": "Doudoune courte à capuche, bleu nuit, au matelassage horizontal bien gonflant. Poignets élastiqués et rabat sur la fermeture.",
+      "featured": false,
+      "media": [
+        {
+          "type": "image",
+          "src": "doudoune-bleu-nuit-1-1600.webp",
+          "w": 1600,
+          "h": 2000,
+          "thumb": "doudoune-bleu-nuit-1-800.webp",
+          "small": "doudoune-bleu-nuit-1-400.webp",
+          "alt": "Doudoune bleu nuit, coloris bleu nuit, vue 1"
+        },
+        {
+          "type": "image",
+          "src": "doudoune-bleu-nuit-2-1600.webp",
+          "w": 1600,
+          "h": 2000,
+          "thumb": "doudoune-bleu-nuit-2-800.webp",
+          "small": "doudoune-bleu-nuit-2-400.webp",
+          "alt": "Doudoune bleu nuit, coloris bleu nuit, vue 2"
+        }
+      ],
+      "price": 180,
+      "status": "disponible",
+      "colors": [
+        {
+          "name": "Bleu nuit"
+        }
+      ]
+    },
+    {
+      "id": "p-doudoune-noire-a-ecusson-rouge",
+      "slug": "doudoune-noire-a-ecusson-rouge",
+      "category": "vestes-doudounes",
+      "name": "Doudoune noire à écusson rouge",
+      "description": "Doudoune courte à capuche, noire et brillante, au matelassage horizontal. Petit écusson rouge brodé sur la poitrine, à côté d’une poche zippée.",
+      "featured": false,
+      "media": [
+        {
+          "type": "image",
+          "src": "doudoune-noire-a-ecusson-rouge-1-1600.webp",
+          "w": 1600,
+          "h": 2000,
+          "thumb": "doudoune-noire-a-ecusson-rouge-1-800.webp",
+          "small": "doudoune-noire-a-ecusson-rouge-1-400.webp",
+          "alt": "Doudoune noire à écusson rouge, coloris noir, vue 1"
+        }
+      ],
+      "price": 180,
+      "status": "disponible",
+      "colors": [
+        {
+          "name": "Noir"
         }
       ]
     },
@@ -1119,6 +1206,84 @@
               "alt": "Doudoune à lentille, coloris gris argenté, vue 2"
             }
           ]
+        }
+      ]
+    },
+    {
+      "id": "p-doudoune-rose-pale",
+      "slug": "doudoune-rose-pale",
+      "category": "vestes-doudounes",
+      "name": "Doudoune rose pâle",
+      "description": "Doudoune courte à capuche, d’un rose pâle légèrement brillant, au matelassage horizontal. Poches zippées et écusson rond sur la manche.",
+      "featured": false,
+      "media": [
+        {
+          "type": "image",
+          "src": "doudoune-rose-pale-1-1600.webp",
+          "w": 1600,
+          "h": 2000,
+          "thumb": "doudoune-rose-pale-1-800.webp",
+          "small": "doudoune-rose-pale-1-400.webp",
+          "alt": "Doudoune rose pâle, coloris rose pâle, vue 1"
+        }
+      ],
+      "price": 195,
+      "status": "disponible",
+      "colors": [
+        {
+          "name": "Rose pâle"
+        }
+      ]
+    },
+    {
+      "id": "p-doudoune-longue-blanc-casse",
+      "slug": "doudoune-longue-blanc-casse",
+      "category": "vestes-doudounes",
+      "name": "Doudoune longue blanc cassé",
+      "description": "Doudoune longue à capuche, blanc cassé, matelassée, avec zip et poignets noirs. Bordure fourrée amovible pour la capuche.",
+      "featured": false,
+      "media": [
+        {
+          "type": "image",
+          "src": "doudoune-longue-blanc-casse-1-1600.webp",
+          "w": 1600,
+          "h": 2000,
+          "thumb": "doudoune-longue-blanc-casse-1-800.webp",
+          "small": "doudoune-longue-blanc-casse-1-400.webp",
+          "alt": "Doudoune longue blanc cassé, coloris blanc cassé, vue 1"
+        }
+      ],
+      "price": 210,
+      "status": "disponible",
+      "colors": [
+        {
+          "name": "Blanc cassé"
+        }
+      ]
+    },
+    {
+      "id": "p-doudoune-longue-noire",
+      "slug": "doudoune-longue-noire",
+      "category": "vestes-doudounes",
+      "name": "Doudoune longue noire",
+      "description": "Doudoune longue à capuche, noire et mate, matelassée, avec un rabat à pressions sur le zip. Écusson rond sur la manche.",
+      "featured": false,
+      "media": [
+        {
+          "type": "image",
+          "src": "doudoune-longue-noire-1-1600.webp",
+          "w": 1600,
+          "h": 2000,
+          "thumb": "doudoune-longue-noire-1-800.webp",
+          "small": "doudoune-longue-noire-1-400.webp",
+          "alt": "Doudoune longue noire, coloris noir, vue 1"
+        }
+      ],
+      "price": 210,
+      "status": "disponible",
+      "colors": [
+        {
+          "name": "Noir"
         }
       ]
     },
@@ -2596,7 +2761,7 @@
       "slug": "chaussure-sport-2",
       "category": "chaussures",
       "name": "Chaussure sport à grosse semelle",
-      "description": "Baskets à grosse semelle sculptée, mesh et empiècements façon daim. Cinq coloris, du noir au moutarde.",
+      "description": "Baskets à grosse semelle sculptée, mesh et empiècements façon daim. Dix coloris, du tout noir au violet et orange.",
       "featured": false,
       "media": [
         {
@@ -2738,6 +2903,121 @@
               "thumb": "chaussure-sport-2-moutarde-et-noir-2-800.webp",
               "small": "chaussure-sport-2-moutarde-et-noir-2-400.webp",
               "alt": "Chaussure sport à grosse semelle, coloris moutarde et noir, vue 2"
+            }
+          ]
+        },
+        {
+          "name": "Tout noir",
+          "media": [
+            {
+              "type": "image",
+              "src": "chaussure-sport-2-tout-noir-1-1600.webp",
+              "w": 1600,
+              "h": 2000,
+              "thumb": "chaussure-sport-2-tout-noir-1-800.webp",
+              "small": "chaussure-sport-2-tout-noir-1-400.webp",
+              "alt": "Chaussure sport à grosse semelle, coloris tout noir, vue 1"
+            },
+            {
+              "type": "image",
+              "src": "chaussure-sport-2-tout-noir-2-1600.webp",
+              "w": 1600,
+              "h": 2000,
+              "thumb": "chaussure-sport-2-tout-noir-2-800.webp",
+              "small": "chaussure-sport-2-tout-noir-2-400.webp",
+              "alt": "Chaussure sport à grosse semelle, coloris tout noir, vue 2"
+            }
+          ]
+        },
+        {
+          "name": "Gris moyen",
+          "media": [
+            {
+              "type": "image",
+              "src": "chaussure-sport-2-gris-moyen-1-1600.webp",
+              "w": 1600,
+              "h": 2000,
+              "thumb": "chaussure-sport-2-gris-moyen-1-800.webp",
+              "small": "chaussure-sport-2-gris-moyen-1-400.webp",
+              "alt": "Chaussure sport à grosse semelle, coloris gris moyen, vue 1"
+            },
+            {
+              "type": "image",
+              "src": "chaussure-sport-2-gris-moyen-2-1600.webp",
+              "w": 1600,
+              "h": 2000,
+              "thumb": "chaussure-sport-2-gris-moyen-2-800.webp",
+              "small": "chaussure-sport-2-gris-moyen-2-400.webp",
+              "alt": "Chaussure sport à grosse semelle, coloris gris moyen, vue 2"
+            }
+          ]
+        },
+        {
+          "name": "Vert sauge et gris",
+          "media": [
+            {
+              "type": "image",
+              "src": "chaussure-sport-2-vert-sauge-et-gris-1-1600.webp",
+              "w": 1600,
+              "h": 2000,
+              "thumb": "chaussure-sport-2-vert-sauge-et-gris-1-800.webp",
+              "small": "chaussure-sport-2-vert-sauge-et-gris-1-400.webp",
+              "alt": "Chaussure sport à grosse semelle, coloris vert sauge et gris, vue 1"
+            },
+            {
+              "type": "image",
+              "src": "chaussure-sport-2-vert-sauge-et-gris-2-1600.webp",
+              "w": 1600,
+              "h": 2000,
+              "thumb": "chaussure-sport-2-vert-sauge-et-gris-2-800.webp",
+              "small": "chaussure-sport-2-vert-sauge-et-gris-2-400.webp",
+              "alt": "Chaussure sport à grosse semelle, coloris vert sauge et gris, vue 2"
+            }
+          ]
+        },
+        {
+          "name": "Bleu et taupe",
+          "media": [
+            {
+              "type": "image",
+              "src": "chaussure-sport-2-bleu-et-taupe-1-1600.webp",
+              "w": 1600,
+              "h": 2000,
+              "thumb": "chaussure-sport-2-bleu-et-taupe-1-800.webp",
+              "small": "chaussure-sport-2-bleu-et-taupe-1-400.webp",
+              "alt": "Chaussure sport à grosse semelle, coloris bleu et taupe, vue 1"
+            },
+            {
+              "type": "image",
+              "src": "chaussure-sport-2-bleu-et-taupe-2-1600.webp",
+              "w": 1600,
+              "h": 2000,
+              "thumb": "chaussure-sport-2-bleu-et-taupe-2-800.webp",
+              "small": "chaussure-sport-2-bleu-et-taupe-2-400.webp",
+              "alt": "Chaussure sport à grosse semelle, coloris bleu et taupe, vue 2"
+            }
+          ]
+        },
+        {
+          "name": "Violet et orange",
+          "media": [
+            {
+              "type": "image",
+              "src": "chaussure-sport-2-violet-et-orange-1-1600.webp",
+              "w": 1600,
+              "h": 2000,
+              "thumb": "chaussure-sport-2-violet-et-orange-1-800.webp",
+              "small": "chaussure-sport-2-violet-et-orange-1-400.webp",
+              "alt": "Chaussure sport à grosse semelle, coloris violet et orange, vue 1"
+            },
+            {
+              "type": "image",
+              "src": "chaussure-sport-2-violet-et-orange-2-1600.webp",
+              "w": 1600,
+              "h": 2000,
+              "thumb": "chaussure-sport-2-violet-et-orange-2-800.webp",
+              "small": "chaussure-sport-2-violet-et-orange-2-400.webp",
+              "alt": "Chaussure sport à grosse semelle, coloris violet et orange, vue 2"
             }
           ]
         }
@@ -4060,6 +4340,6 @@
     "showSizes": false,
     "showStatus": true
   },
-  "updatedAt": "2026-11-28T12:09:37.373Z",
+  "updatedAt": "2026-11-28T13:17:27.126Z",
   "quality": "Toutes nos pièces sont en qualité 1.1 !"
 }
