@@ -69,15 +69,15 @@
       "name": "Survêtements",
       "tagline": "Survêtements et ensembles assortis, à porter au quotidien.",
       "universe": "vetements",
-      "count": 6,
+      "count": 5,
       "cover": {
         "type": "image",
-        "src": "veste-de-survetement-1-1600.webp",
+        "src": "survetement-bleu-nuit-1-1600.webp",
         "w": 1600,
         "h": 2000,
-        "thumb": "veste-de-survetement-1-800.webp",
-        "small": "veste-de-survetement-1-400.webp",
-        "alt": "Veste de survêtement, coloris bleu ardoise"
+        "thumb": "survetement-bleu-nuit-1-800.webp",
+        "small": "survetement-bleu-nuit-1-400.webp",
+        "alt": "Survêtement bleu nuit, coloris bleu nuit"
       }
     },
     {
@@ -1574,83 +1574,6 @@
               "thumb": "survetement-a-brandebourgs-rose-framboise-1-800.webp",
               "small": "survetement-a-brandebourgs-rose-framboise-1-400.webp",
               "alt": "Survêtement à brandebourgs — rose framboise, ensemble veste et pantalon"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "p-veste-de-survetement",
-      "slug": "veste-de-survetement",
-      "category": "survetements-vetements",
-      "name": "Veste de survêtement",
-      "description": "Veste zippée à col montant, bandes sur les épaules et brandebourgs sur le devant. Quatre coloris : bleu ardoise, rouge, bleu marine ou bleu glacier.",
-      "featured": 3,
-      "media": [
-        {
-          "type": "image",
-          "src": "veste-de-survetement-1-1600.webp",
-          "w": 1600,
-          "h": 2000,
-          "thumb": "veste-de-survetement-1-800.webp",
-          "small": "veste-de-survetement-1-400.webp",
-          "alt": "Veste de survêtement, coloris bleu ardoise, vue 1"
-        },
-        {
-          "type": "image",
-          "src": "veste-de-survetement-2-1600.webp",
-          "w": 1600,
-          "h": 2000,
-          "thumb": "veste-de-survetement-2-800.webp",
-          "small": "veste-de-survetement-2-400.webp",
-          "alt": "Veste de survêtement, coloris bleu ardoise, vue 2"
-        }
-      ],
-      "price": 130,
-      "status": "disponible",
-      "colors": [
-        {
-          "name": "Bleu ardoise"
-        },
-        {
-          "name": "Rouge",
-          "media": [
-            {
-              "type": "image",
-              "src": "veste-de-survetement-rouge-1-1600.webp",
-              "w": 1600,
-              "h": 2000,
-              "thumb": "veste-de-survetement-rouge-1-800.webp",
-              "small": "veste-de-survetement-rouge-1-400.webp",
-              "alt": "Veste de survêtement, coloris rouge"
-            }
-          ]
-        },
-        {
-          "name": "Bleu marine",
-          "media": [
-            {
-              "type": "image",
-              "src": "veste-de-survetement-bleu-marine-1-1600.webp",
-              "w": 1600,
-              "h": 2000,
-              "thumb": "veste-de-survetement-bleu-marine-1-800.webp",
-              "small": "veste-de-survetement-bleu-marine-1-400.webp",
-              "alt": "Veste de survêtement, coloris bleu marine"
-            }
-          ]
-        },
-        {
-          "name": "Bleu glacier",
-          "media": [
-            {
-              "type": "image",
-              "src": "veste-de-survetement-bleu-glacier-1-1600.webp",
-              "w": 1600,
-              "h": 2000,
-              "thumb": "veste-de-survetement-bleu-glacier-1-800.webp",
-              "small": "veste-de-survetement-bleu-glacier-1-400.webp",
-              "alt": "Veste de survêtement, coloris bleu glacier"
             }
           ]
         }
@@ -4334,6 +4257,6 @@
     "showSizes": false,
     "showStatus": true
   },
-  "updatedAt": "2026-11-28T13:17:27.126Z",
+  "updatedAt": "2026-12-01T15:45:00.000Z",
   "quality": "Toutes nos pièces sont en qualité 1.1 !"
 }
