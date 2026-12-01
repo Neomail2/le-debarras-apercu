@@ -15,8 +15,6 @@ const ICONS = {
   up: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 19V5M6 11l6-6 6 6"/></svg>',
   chevron: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M6 9.5l6 6 6-6"/></svg>',
   next: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M9.5 6l6 6-6 6"/></svg>',
-  whatsapp: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M4.5 19.5l1.2-3.6A8 8 0 1 1 8.6 18.6z"/><path d="M9.2 8.6c.2-.4.4-.5.7-.5h.5c.2 0 .4.1.5.4l.6 1.5c.1.2 0 .5-.1.7l-.5.6c.5 1 1.4 1.9 2.4 2.4l.6-.5c.2-.2.5-.2.7-.1l1.5.6c.3.1.4.3.4.5v.5c0 .3-.1.5-.5.7-.6.3-1.4.5-2.3.2a8.3 8.3 0 0 1-4.9-4.9c-.3-.8-.1-1.6.2-2.2z"/></svg>',
-  phone: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M6.6 3.5h2.6l1.3 4-2 1.4a12 12 0 0 0 6.6 6.6l1.4-2 4 1.3v2.6a2 2 0 0 1-2.2 2A16.5 16.5 0 0 1 4.6 5.7a2 2 0 0 1 2-2.2z"/></svg>',
 };
 const STATUS = { disponible: 'Disponible', reserve: 'Réservé', vendu: 'Vendu' };
 
@@ -139,19 +137,6 @@ function picture(m, { sizes = '50vw', eager = false } = {}) {
   return wrap;
 }
 
-let toastTimer;
-function toast(text) {
-  let el = document.querySelector('.toast');
-  if (!el) {
-    el = h('div', { class: 'toast', role: 'status' });
-    document.body.append(el);
-  }
-  el.textContent = typo(text);
-  window.requestAnimationFrame(() => el.classList.add('is-on'));
-  clearTimeout(toastTimer);
-  toastTimer = setTimeout(() => el.classList.remove('is-on'), Math.min(9000, 2600 + text.length * 40));
-}
-
 function applyTheme(theme = {}) {
   const root = document.documentElement.style;
   for (const [k, v] of Object.entries(theme.colors || {})) if (/^#[0-9a-f]{6}$/i.test(v)) root.setProperty(`--${k}`, v);
@@ -204,7 +189,7 @@ function mascot(cls = '', art = null) {
  *  Toujours dans le flux de la page (place réservée) : elle ne recouvre jamais un contenu. */
 function guide(role, text, { first = 'enter', art = null, note = null } = {}) {
   const m = mascot('guide__mascot', art);
-  const bubble = h('p', { class: 'say' }, text, note ? h('strong', { class: 'say__note' }, note) : null);
+  const bubble = h('p', { class: text ? 'say' : 'say say--note' }, text, note ? h('strong', { class: 'say__note' }, note) : null);
   const root = h('div', { class: `guide guide--${role}`, 'data-mascot': role }, m.root, bubble);
   m.root.addEventListener('click', () => m.play('boop'));
   m.play(first);
@@ -381,36 +366,6 @@ function universesOf(c) {
 }
 const countOf = (catId) => state.maps.byCat.get(catId)?.length || 0;
 
-// Contact : WhatsApp (numéro et message dans les données). Catalogue, pas commande : le message cite la pièce et
-// son lien, rien d'autre (ni taille, ni option choisie).
-function contactLinks(p) {
-  const c = state.catalog?.contact || {};
-  const placeholders = state.catalog?.contactPlaceholders || [];
-  const link = p ? `${window.location.origin}${BASE}/p/${p.slug}` : `${window.location.origin}${BASE}/`;
-  const tpl = c.whatsapp?.message || 'Bonjour, je suis intéressé(e) par « {produit} » : {lien}';
-  const text = p ? tpl.replaceAll('{produit}', p.name).replaceAll('{lien}', link) : 'Bonjour, j’ai une question sur le catalogue Le Débarras.';
-  const out = [];
-  const number = String(c.whatsapp?.number || '').replace(/\D/g, '');
-  if (number) {
-    out.push({ kind: 'whatsapp', label: p ? 'Demander sur WhatsApp' : 'Écrire sur WhatsApp', href: `https://wa.me/${number}?text=${encodeURIComponent(text)}` });
-  } else if (placeholders.includes('whatsapp')) {
-    // Maquette : pas encore de numéro. On montre le message qui partira, sans rien ouvrir.
-    const preview = p ? tpl.replaceAll('{produit}', p.name).replaceAll('{lien}', '[lien de la pièce]') : text;
-    out.push({ kind: 'whatsapp', label: p ? 'Demander sur WhatsApp' : 'Écrire sur WhatsApp', toast: `Maquette — WhatsApp s’ouvrira avec : « ${preview} »` });
-  }
-  if (c.phone) out.push({ kind: 'phone', label: 'Appeler', href: `tel:${c.phone.number.replace(/[^+\d]/g, '')}` });
-  return out;
-}
-
-function contactButtons(p) {
-  return contactLinks(p).map((c, i) => {
-    const cls = `btn ${i === 0 ? 'btn--dark' : 'btn--outline'} btn--block`;
-    return c.href
-      ? h('a', { class: cls, href: c.href, target: '_blank', rel: 'noopener noreferrer' }, icon(c.kind), c.label)
-      : h('button', { class: cls, type: 'button', onclick: () => toast(c.toast) }, icon(c.kind), c.label);
-  });
-}
-
 async function logout() {
   await api('/api/session', { method: 'DELETE' });
   state.authed = false;
@@ -564,7 +519,7 @@ function footer() {
   const b = state.info.brand;
   return h('footer', { class: 'footer' },
     b.lockup ? brandImg('lockup', { class: 'footer__logo', alt: `${b.name} — ${b.tagline || ''}`, loading: 'lazy', decoding: 'async' }) : null,
-    h('p', {}, 'Catalogue privé réservé aux clients du Débarras. Pas de vente en ligne : les pièces se réservent par message.'),
+    h('p', {}, 'Catalogue privé réservé aux clients du Débarras. Pas de vente en ligne.'),
     state.info.demo?.banner ? h('p', { class: 'footer__demo' }, state.info.demo.banner) : null,
     h('div', { class: 'footer__links' },
       h('a', { href: '/', 'data-link': '' }, 'Accueil du catalogue'),
@@ -704,13 +659,6 @@ function viewHome() {
       featured.length ? h('section', { class: 'section' },
         h('div', { class: 'section__head' }, h('h2', { class: 'section__title brush-under' }, 'Coups de cœur')),
         h('div', { class: 'scroller rail' }, featured.map(card))) : null,
-      h('section', { class: 'how' },
-        h('h2', {}, 'Une pièce vous plaît ?'),
-        h('ol', {},
-          h('li', {}, 'Ouvrez sa fiche : photos, coloris et prix.'),
-          h('li', {}, 'Écrivez-nous en un geste, l’article est indiqué dans le message.'),
-          h('li', {}, 'On vous répond vite pour la réserver.')),
-        h('div', { class: 'how__cta' }, contactButtons(null))),
       footer()));
 }
 
@@ -825,11 +773,12 @@ function sizesBlock(p) {
     h('span', { class: 'sizes__text' }, list.join(' · ')));
 }
 
-// Sur la fiche, la mascotte de la catégorie (sinon l'officielle) invite à écrire et précise la qualité.
+// Sur la fiche, la mascotte de la catégorie (sinon l'officielle) précise la qualité ; pièce vendue : elle le dit.
 function productGuide(p, cat) {
   const opts = { art: cat.mascot, note: qualityNote() };
-  if (p.status === 'vendu') return guide('fiche', 'Celle-ci a trouvé preneur. Écrivez-nous : je vous préviens si une pièce semblable arrive.', { ...opts, first: 'nope' });
-  return guide('fiche', 'Cette pièce vous plaît ? Écrivez-nous, je transmets !', opts);
+  if (p.status === 'vendu') return guide('fiche', 'Celle-ci a trouvé preneur.', { ...opts, first: 'nope' });
+  // Rien d'autre à dire que la qualité (données) ; sans elle, pas de bulle vide : la fiche n'a pas de mascotte.
+  return opts.note ? guide('fiche', null, opts) : { root: null };
 }
 
 function viewProduct(slug) {
@@ -841,7 +790,6 @@ function viewProduct(slug) {
   const video = p.media.find((m) => m.type === 'video');
   const catPath = `/c/${cat.id}`;
   const related = (state.maps.byCat.get(cat.id) || []).filter((x) => x.id !== p.id && x.status !== 'vendu').slice(0, 8);
-  const cta = h('div', { class: 'cta' }, contactButtons(p));
   const g = productGuide(p, cat);
   // Photos + coloris : toucher un coloris remplace les photos de la galerie par les siennes (la vidéo reste).
   const media = h('div', { class: 'product__media' });
@@ -873,8 +821,7 @@ function viewProduct(slug) {
           p.description ? h('p', { class: 'desc' }, p.description) : null,
           p.details?.length ? h('dl', { class: 'details' }, p.details.map((d) => [h('dt', {}, d.label), h('dd', {}, d.value)])) : null,
           g.root,
-          cta,
-          h('p', { class: 'cta__note' }, 'Pas de paiement en ligne : on vous répond pour la réserver.'))),
+          h('p', { class: 'cta__note' }, 'Pas de paiement en ligne.'))),
       video ? videoBlock(p, video) : null,
       related.length ? h('section', { class: 'section' },
         h('div', { class: 'section__head' }, h('h2', { class: 'section__title' }, `Aussi en ${cat.name.toLowerCase()}`),
@@ -909,7 +856,7 @@ function openMenu() {
       state.maps.universes.map((u) => [
         state.maps.universes.length > 1 ? h('p', { class: 'menu__group' }, u.name) : null,
         u.cats.map((c) => h('a', { href: `/c/${c.id}`, 'data-link': '' }, h('span', {}, c.name), h('small', {}, plural(countOf(c.id)))))])),
-    h('div', { class: 'menu__foot' }, contactButtons(null),
+    h('div', { class: 'menu__foot' },
       h('button', { class: 'menu__logout', type: 'button', onclick: logout }, 'Se déconnecter')));
   overlay.open(el);
   companion.close();
@@ -948,17 +895,12 @@ const companion = (() => {
   let route = null;
   let greeted = false;
 
-  function product() {
-    return route?.name === 'product' ? state.maps?.bySlug.get(route.slug) : null;
-  }
   function fill(text, { greeting = false } = {}) {
-    const p = product();
     const kids = [
       h('button', { class: 'bubble__close', type: 'button', 'aria-label': 'Fermer', onclick: close }, icon('close')),
-      h('p', { class: 'bubble__text' }, text || (p ? 'Cette pièce vous plaît ? Écrivez-nous, je transmets !' : 'Une question sur une pièce ? Écrivez-nous.')),
+      h('p', { class: 'bubble__text' }, text || 'Bonne visite !'),
     ];
     if (!greeting) {
-      kids.push(...contactButtons(p));
       if (window.scrollY > 600) {
         kids.push(h('button', { class: 'btn btn--outline btn--block', type: 'button', onclick: () => { close(); window.scrollTo({ top: 0, behavior: reduced ? 'auto' : 'smooth' }); } }, icon('up'), 'Remonter en haut'));
       }
@@ -979,10 +921,10 @@ const companion = (() => {
   function build() {
     if (root || !state.info.brand.mascot) return;
     ctl = mascot();
-    bubble = h('div', { class: 'bubble', id: 'companion-bubble', role: 'dialog', 'aria-label': 'Contacter Le Débarras' });
+    bubble = h('div', { class: 'bubble', id: 'companion-bubble', role: 'dialog', 'aria-label': 'Bulle de la mascotte' });
     root = h('div', { class: 'companion is-hidden' },
       h('button', {
-        class: 'companion__btn', type: 'button', 'aria-label': 'Une question ? Contacter Le Débarras', 'aria-expanded': 'false', 'aria-controls': 'companion-bubble',
+        class: 'companion__btn', type: 'button', 'aria-label': 'Mascotte du Débarras', 'aria-expanded': 'false', 'aria-controls': 'companion-bubble',
         onclick: () => { ctl.play('boop'); if (bubble.classList.contains('is-open')) close(); else open(); },
       }, ctl.root),
       bubble);
@@ -1005,7 +947,7 @@ const companion = (() => {
       if (first && !greeted && !window.sessionStorage.getItem('ld_greeted')) {
         greeted = true;
         window.sessionStorage.setItem('ld_greeted', '1');
-        setTimeout(() => { if (state.authed) open('Bienvenue ! Une question ? Je suis là.', { greeting: true }); }, 900);
+        setTimeout(() => { if (state.authed) open('Bienvenue !', { greeting: true }); }, 900);
         setTimeout(() => { if (bubble?.classList.contains('is-greeting')) close(); }, 3900);
       }
     },

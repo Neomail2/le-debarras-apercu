@@ -4299,12 +4299,6 @@
       ]
     }
   ],
-  "contact": {
-    "whatsapp": {
-      "number": "33644087221",
-      "message": "Bonjour, je suis intéressé(e) par « {produit} » : {lien}"
-    }
-  },
   "home": {
     "title": "La sélection du moment",
     "subtitle": "Des pièces choisies une à une, à prix réduits.",
